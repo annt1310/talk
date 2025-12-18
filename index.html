@@ -3,22 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dialora Integration</title>
+    <title>Full Page Chat</title>
     <style>
-        /* Loại bỏ toàn bộ lề và làm nền trong suốt */
-        body, html {
-            margin: 0;
-            padding: 0;
+        body, html { 
+            margin: 0; 
+            padding: 0; 
+            width: 100%; 
+            height: 100vh; 
+            overflow: hidden; 
+        }
+        /* Cố gắng ép widget chiếm trọn không gian nếu nó nằm trong một thẻ div */
+        #dialora-widget-container {
             width: 100%;
             height: 100%;
-            overflow: hidden;
-            background-color: transparent; /* Giúp tiệp màu với Dashboard */
         }
     </style>
 </head>
 <body>
 
-    <script async src="https://app.dialora.ai/widget.js" data-client-key="wdgt_kfzuau30hg2z30vfsp7lcgcx"></script>
+    <div id="dialora-widget-container">
+        <script async src="https://app.dialora.ai/widget.js" data-client-key="wdgt_kfzuau30hg2z30vfsp7lcgcx"></script>
+    </div>
 
 </body>
 </html>
